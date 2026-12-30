@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Leif Henriksen — Biomedical Science student, EMT, national cyclist, and concert pianist." />
+  <title>Leif Henriksen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ NAV ══════════════════════ -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">LH</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <!-- Sun -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <!-- Moon -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-left">
+      <p class="hero-eyebrow">Biomedical Science · Liberty University · Class of 2027</p>
+      <h1 class="hero-name">
+        <span class="name-line"><span class="name-word">Leif</span></span>
+        <span class="name-line"><span class="name-word">Henriksen</span></span>
+      </h1>
+      <p class="hero-tagline">EMT &nbsp;·&nbsp; Surgeon's Assistant<br>National Cyclist &nbsp;·&nbsp; Concert Pianist</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn-primary">View my work</a>
+        <a href="mailto:christian.leif@icloud.com" class="btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="henriksen251.JPG" alt="Leif Henriksen" id="heroImg" class="hero-img" />
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="scroll-cue" id="scrollCue">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ STATS ══════════════════════ -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-n" data-target="3.5" data-decimal="1">3.5</span>
+          <span class="stat-l">GPA</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-target="75" data-suffix="+">75+</span>
+          <span class="stat-l">Clinical Hours</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-target="14">14</span>
+          <span class="stat-l">Years Piano</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n">3rd°</span>
+          <span class="stat-l">Black Belt</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-target="11">11</span>
+          <span class="stat-l">Years TKD</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ ABOUT ══════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">About Me</p>
+        <h2 class="section-title">Driven by precision.<br>Defined by purpose.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p class="about-lead">I'm a Biomedical Science student at Liberty University with hands-on clinical experience across three countries. From assisting in surgery at a remote hospital in Honduras to leading cycling teams at national competitions, I bring the same precision and discipline to every pursuit.</p>
+          <p>My goal is a career at the intersection of medicine and research. I've built a foundation of real-world clinical skills alongside rigorous laboratory training — and I'm driven to push the boundaries of what's possible in biomedical science.</p>
+          <div class="about-details">
+            <div class="detail-row">
+              <span class="detail-key">Education</span>
+              <span class="detail-val">B.S. Biomedical Science, Liberty University ('27)</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-key">Based in</span>
+              <span class="detail-val">Fredericksburg, Virginia</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-key">Certified</span>
+              <span class="detail-val">National Registry EMT · CPR / BLS</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-photos fade-up">
+          <div class="photo-stack">
+            <div class="photo-card photo-main">
+              <img src="IMG_3860.jpg" alt="Surgical mission work at Hospital Loma de Luz, Honduras" />
+              <div class="photo-caption">Hospital Loma de Luz — Honduras, Feb 2026</div>
+            </div>
+            <div class="photo-card photo-secondary">
+              <img src="IMG_3861.PNG" alt="Liberty University Cycling Team" />
+              <div class="photo-caption">Liberty University Cycling — 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SKILLS ══════════════════════ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">Skills &amp; Expertise</p>
+        <h2 class="section-title">Built in the lab.<br>Tested in the field.</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-cat fade-up">
+          <h3 class="skill-cat-title"><span class="cat-icon">🏥</span>Clinical &amp; Medical</h3>
+          <div class="chips">
+            <span class="chip">Patient Assessment</span>
+            <span class="chip">Trauma Management</span>
+            <span class="chip">Airway Management</span>
+            <span class="chip">Surgical Assistance</span>
+            <span class="chip">EMS Documentation</span>
+            <span class="chip">O₂ Administration</span>
+            <span class="chip">Anesthesiology Support</span>
+            <span class="chip">Pre / Post-Op Care</span>
+            <span class="chip">Pediatric Medicine</span>
+            <span class="chip">Emergency Medicine</span>
+          </div>
+        </div>
+
+        <div class="skill-cat fade-up">
+          <h3 class="skill-cat-title"><span class="cat-icon">🧬</span>Molecular Biology</h3>
+          <div class="chips">
+            <span class="chip">PCR</span>
+            <span class="chip">DNA Extraction</span>
+            <span class="chip">Gel Electrophoresis</span>
+            <span class="chip">Gene Cloning</span>
+            <span class="chip">Homologous Recombination</span>
+            <span class="chip">SANGER Sequencing</span>
+            <span class="chip">BLAST Analysis</span>
+            <span class="chip">Primer Design (APE)</span>
+            <span class="chip">HeLa Cell Work</span>
+            <span class="chip">rRNA Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-cat fade-up">
+          <h3 class="skill-cat-title"><span class="cat-icon">🔬</span>Microbiology</h3>
+          <div class="chips">
+            <span class="chip">Bacterial Culturing</span>
+            <span class="chip">Gram Staining</span>
+            <span class="chip">Acid-Fast Staining</span>
+            <span class="chip">Endospore Staining</span>
+            <span class="chip">Fluorescent Microscopy</span>
+            <span class="chip">Phase-Contrast Microscopy</span>
+            <span class="chip">Aseptic Technique</span>
+            <span class="chip">Biochemical Testing</span>
+            <span class="chip">Serial Dilution</span>
+            <span class="chip">Mutation Induction</span>
+          </div>
+        </div>
+
+        <div class="skill-cat fade-up">
+          <h3 class="skill-cat-title"><span class="cat-icon">⚗️</span>Analytical Chemistry</h3>
+          <div class="chips">
+            <span class="chip">IR Spectroscopy</span>
+            <span class="chip">Mass Spectrometry</span>
+            <span class="chip">NMR Spectroscopy</span>
+            <span class="chip">UV-Vis Spectroscopy</span>
+            <span class="chip">Thin Layer Chromatography</span>
+            <span class="chip">Rf Calculations</span>
+            <span class="chip">Micropipetting</span>
+            <span class="chip">Solution Preparation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ EXPERIENCE ══════════════════════ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">From the OR to<br>the open road.</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="tl-date">Feb 2026</span>
+            <span class="tl-tag tag-clinical">Clinical</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Medical / Surgical Tech Volunteer</h3>
+            <h4>Hospital Loma de Luz — Belfate, Honduras <span class="hours-badge">75 hrs</span></h4>
+            <ul>
+              <li>Supported a surgical missions team in a remote hospital setting across multiple specialties</li>
+              <li>Shadowed physicians in Pediatric Surgery, OB/GYN, Emergency Medicine, and Pediatric Consultations</li>
+              <li>Assisted in Pediatric Anesthesiology and provided support in pre-operative and post-operative patient care</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="tl-date">May 2025</span>
+            <span class="tl-tag tag-clinical">Clinical</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Surgical Shadow / Volunteer</h3>
+            <h4>York Hospital — York, Pennsylvania <span class="hours-badge">40 hrs</span></h4>
+            <ul>
+              <li>Shadowed attending physicians across Cardiology, Emergency Department, Radiology, and Internal Medicine</li>
+              <li>Observed clinical workflows, patient care protocols, and interdepartmental coordination</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="tl-date">May 2025</span>
+            <span class="tl-tag tag-clinical">Clinical</span>
+          </div>
+          <div class="timeline-body">
+            <h3>EMT Clinical Rotation</h3>
+            <h4>Fairfax County Ambulance — Fairfax, Virginia <span class="hours-badge">15 hrs</span></h4>
+            <ul>
+              <li>Conducted patient assessments and reviewed patient histories in a field setting</li>
+              <li>Applied EMT training in live pre-hospital emergency care situations</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="tl-date">2020 – Present</span>
+            <span class="tl-tag tag-work">Work</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Trek Certified Lead Bicycle Technician</h3>
+            <h4>Trek Bikes — Fredericksburg, Virginia</h4>
+            <ul>
+              <li>Perform complex mechanical diagnostics and precision repairs on high-end performance bicycles</li>
+              <li>Train new employees in systems operation, maintenance procedures, and bicycle assembly</li>
+              <li>Handle customer service and high-value sales transactions up to $7,000</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CERTIFICATIONS ══════════════════════ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">Certifications</p>
+        <h2 class="section-title">Credentialed<br>&amp; ready.</h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card fade-up">
+          <div class="cert-badge">EMT</div>
+          <div class="cert-info">
+            <h3>Emergency Medical Technician</h3>
+            <p>National Registry of Emergency Medical Technicians</p>
+            <span class="cert-date">July 2025</span>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up">
+          <div class="cert-badge">EMT</div>
+          <div class="cert-info">
+            <h3>EMT Certification</h3>
+            <p>Commonwealth Criminal Justice Academy — Fredericksburg, VA</p>
+            <span class="cert-date">July 2025</span>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up">
+          <div class="cert-badge">BLS</div>
+          <div class="cert-info">
+            <h3>CPR / Basic Life Support</h3>
+            <p>HSI American Safety &amp; Health Institute</p>
+            <span class="cert-date">Current</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ BEYOND THE LAB ══════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">Beyond the Lab</p>
+        <h2 class="section-title">Discipline in every<br>pursuit.</h2>
+      </div>
+      <div class="beyond-grid">
+
+        <div class="beyond-card fade-up">
+          <div class="beyond-img">
+            <img src="IMG_3861.PNG" alt="Liberty University competitive cycling" />
+          </div>
+          <div class="beyond-body">
+            <h3>Competitive Cyclist</h3>
+            <p>Regionally ranked. Team Leader of Liberty University Mountain Biking &amp; Road Cycling Teams. Competed at USA Cycling National Championships, October 2025.</p>
+          </div>
+        </div>
+
+        <div class="beyond-card fade-up">
+          <div class="beyond-img piano-crop">
+            <img src="henriksen251.JPG" alt="Concert pianist" />
+          </div>
+          <div class="beyond-body">
+            <h3>Concert Pianist</h3>
+            <p>14 years of classical training. 1st Place, ArtsLive Young Artist Competition (2020). Finalist, Piedmont Symphony Orchestra Young Artist Competition (2021).</p>
+          </div>
+        </div>
+
+        <div class="beyond-card beyond-card-icon fade-up">
+          <div class="beyond-icon-wrap">🥋</div>
+          <div class="beyond-body">
+            <h3>3rd Degree Black Belt</h3>
+            <p>11 years of Tae Kwon Do — self-defense, sparring, and leadership. Member of Do Jang Leadership Team.</p>
+          </div>
+        </div>
+
+        <div class="beyond-card beyond-card-icon fade-up">
+          <div class="beyond-icon-wrap">🏆</div>
+          <div class="beyond-body">
+            <h3>Science Fair Champion</h3>
+            <p>Three-time First Place at Piedmont Regional Science Fair at UVA (2018–2020). 4th Place at the 2020 Virginia State Science &amp; Engineering Fair.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTACT ══════════════════════ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Let's connect.</h2>
+        <p class="contact-sub fade-up">Open to research positions, internships, and clinical opportunities.</p>
+      </div>
+      <div class="contact-cards fade-up">
+
+        <a href="mailto:christian.leif@icloud.com" class="contact-card">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">christian.leif@icloud.com</span>
+        </a>
+
+        <a href="tel:5407375050" class="contact-card">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.44 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.41a16 16 0 0 0 5.65 5.65l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">(540) 737-5050</span>
+        </a>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Fredericksburg, Virginia</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Leif Henriksen</span>
+        <span class="footer-meta">B.S. Biomedical Science · Liberty University · Class of 2027</span>
+        <span class="footer-copy">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
